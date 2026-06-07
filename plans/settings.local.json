@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/WCON/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/27455b5f-b555-4b85-af1b-1c690a7b6167/77aa5970-4a9e-4aff-a15e-84c150c38289/skills/xlsx/**)",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3)",
+      "PowerShell(python -c \"import pandas as pd; xl = pd.read_excel\\(r'C:\\\\Users\\\\WCON\\\\Desktop\\\\����CLAUDE\\\\2026 PMO Dashboard.xlsx', sheet_name=None\\); [print\\(f'=== {n} ==='\\); print\\(df.head\\(30\\).to_string\\(\\)\\); print\\(\\) for n, df in xl.items\\(\\)]\" 2>&1)",
+      "Bash(ls ~/.claude/projects/ | head -20)",
+      "Bash(xargs ls -t)",
+      "Bash(node -e \"require\\('fs'\\); console.log\\('node ok'\\)\")",
+      "Bash(node -e \"require\\('xlsx'\\)\")",
+      "Bash(cd /tmp)",
+      "Bash(npm install *)",
+      "Bash(node make_excel.js)",
+      "Skill(update-config)",
+      "Skill(update-config:*)"
+    ]
+  }
+}
